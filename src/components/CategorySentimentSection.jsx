@@ -101,20 +101,37 @@ const CategorySentimentSection = () => {
             </div>
           </div>
 
-          {/* SENTIMENT */}
-          <div style={{ flex: 1 }}>
-            <label style={styles.label}>Sentiment :</label>
+          {/* SENTIMENT (MULTI-SELECT CHECKBOXES) */}
+<div style={{ flex: 1 }}>
+  <label style={styles.label}>Sentiment :</label>
 
-            <div style={styles.selectWrapper}>
-              <select style={styles.selectBox}>
-                <option value="">Select Sentiment</option>
-                <option value="bullish">Bullish</option>
-                <option value="bearish">Bearish</option>
-                <option value="neutral">Neutral</option>
-              </select>
-              <span style={styles.arrowIcon}>⌄</span>
-            </div>
-          </div>
+  <div style={{ 
+    display: "flex", 
+    gap: "12px", 
+    background: "#F5F5F5",
+    padding: "10px 12px",
+    borderRadius: "8px",
+    border: "1px solid #ddd",
+    alignItems: "center"
+  }}>
+    
+    <label style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px" }}>
+      <input type="checkbox" value="bullish" />
+      Bullish
+    </label>
+
+    <label style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px" }}>
+      <input type="checkbox" value="bearish" />
+      Bearish
+    </label>
+
+    <label style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "14px" }}>
+      <input type="checkbox" value="neutral" />
+      Neutral
+    </label>
+
+  </div>
+</div>
 
         </div>
       </div>
