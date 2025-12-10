@@ -28,7 +28,7 @@ const ProcessedArticlesPage = ({ pageNumber, setPageNumber, onBack }) => {
       height: "55px",
       borderRadius: "50%",
       backgroundColor: "#ffffff",
-      border: "4px solid #450909",
+      // border: "4px solid #450909",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -36,15 +36,6 @@ const ProcessedArticlesPage = ({ pageNumber, setPageNumber, onBack }) => {
       boxShadow: "0px 5px 14px rgba(0,0,0,0.28)",   // stronger shadow
       transition: "0.2s ease-in-out",
     },
-
-    /* EXTRA BOLD, BIGGER ARROW */
-    backArrow: {
-      fontSize: "32px",
-      fontWeight: "900",
-      color: "#450909",
-      lineHeight: "0",                // arrow perfectly centered vertically
-    },
-
     /* CENTER TITLE */
     title: {
       fontSize: "28px",
@@ -76,10 +67,14 @@ const ProcessedArticlesPage = ({ pageNumber, setPageNumber, onBack }) => {
       {/* 🔹 TITLE WITH BACK ARROW */}
       <div style={styles.titleRow}>
 
-        {/* 🔙 BACK BUTTON (CIRCLE + BOLD ARROW) */}
-        <div style={styles.backArrowContainer} onClick={onBack}>
-          <span style={styles.backArrow}>←</span>
-        </div>
+       <div style={styles.backArrowContainer} onClick={onBack}>
+  <img 
+    src="/arrow.png"        // <-- your arrow image inside public/
+    alt="Back"
+    style={{ width: "38px", height: "38px", objectFit: "contain" }}
+  />
+</div>
+
 
         {/* CENTER TITLE */}
         <div style={styles.title}>PROCESSED ARTICLES</div>
